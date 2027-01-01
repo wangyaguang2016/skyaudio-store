@@ -1,0 +1,7 @@
+catalog_pages/
+review/
+_*
+*.json
+*.py
+_sheet*.jpg
+_s*.jpg
