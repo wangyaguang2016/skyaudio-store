@@ -408,6 +408,8 @@ burger.addEventListener("click", () => menu.classList.toggle("open"));
 menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("open"); gaEvent('nav_click', {link:a.getAttribute('href'), location:'header'}); }));
 document.querySelectorAll(".contact-link").forEach(a => a.addEventListener("click", () => gaEvent('contact_click', {channel: a.href.startsWith('mailto:') ? 'email' : 'whatsapp', location:'contact_strip'})));
 document.getElementById("ctaWa").addEventListener("click", () => gaEvent('contact_click', {channel:'whatsapp', location:'cta'}));
+const fab = document.getElementById("waFab");
+if(fab) fab.addEventListener("click", () => gaEvent('contact_click', {channel:'whatsapp', location:'fab'}));
 renderGrids();
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
